@@ -1,0 +1,16 @@
+# Data Science
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+requests
+
+# Backend
+fastapi
+uvicorn
+python-multipart
+
+# Utilities
+python-dotenv
+pytest
